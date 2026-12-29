@@ -12,3 +12,4 @@ image: ghcr.io/home-assistant/app-cec-scan
 startup: once
 video: true
 init: false
+supervisor_api_tcp: false
