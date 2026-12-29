@@ -1,5 +1,5 @@
 # Base image updated by Renovate, update versionCompatibility on Alpine base bump
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.23-2026.11.1@sha256:b9916671d3df931e47f2f90a219520e091b364c3a05a6d54dc5c9e1545bccf0b
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.23-2026.12.0@sha256:fff0417b114a0cdb90048b57dbd5b9c00ed99d009d9d08a2b4f3c3820988850b
 FROM $BUILD_FROM
 
 # Build libcec for HDMI-CEC
